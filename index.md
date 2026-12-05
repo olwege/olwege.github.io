@@ -2,23 +2,28 @@
 layout: default
 title: oliver wege
 ---
-currently, this page mainly serves the purpose of providing easy access to the theses of my mechanical engineering studies. for more recent research activities please check out [my profile on the university webpage](https://www.cats.rwth-aachen.de/cms/cats/der-lehrstuhl/team/~bkckdt/wege-oliver/?lidx=1&allou=1) or [orcid.org/0009-0003-9177-4131](https://orcid.org/0009-0003-9177-4131) :)
+{%- assign bib = site.data.bibliography -%}
 
-# .master thesis
-<a href="/content/master-thesis" class="imghover">
-<img src="/thumbnails/msc-thesis.png " alt="msc-thesis" width="300"/>
-</a>
+hi, i'm oliver – phd student in computational engineering at the chair for [computational analysis of technical systems](https://www.cats.rwth-aachen.de), rwth aachen university. you can find me on [the university webpage](https://www.cats.rwth-aachen.de/cms/cats/der-lehrstuhl/team/~bkckdt/wege-oliver/?lidx=1&allou=1) and on [orcid.org/0009-0003-9177-4131](https://orcid.org/0009-0003-9177-4131). emails are always welcome at [wege@cats.rwth-aachen.de](mailto:wege@cats.rwth-aachen.de) :)
 
-# .bachelor thesis
-<a href="/content/bachelor-thesis" class="imghover">
-<img src="/thumbnails/beng-thesis.png " alt="beng-thesis" width="300"/>
-</a>
+[cv](#cv) · [publications](#publications) · [presentations](#presentations) · [theses](#theses) · [photos](/photos/) · [everything as pdf](/files/docs/wege_publications.pdf)
+{: .toc}
 
-# .contact
-oliver wege, m.sc. <br>
-phd student in computational engineering <br>
-emails always welcome [wege@cats.rwth-aachen.de](mailto:wege@cats.rwth-aachen.de)  <br>
+# .curriculum vitae {#cv}
+my cv is available as [pdf](/files/docs/wege_cv.pdf).
 
-computational analysis of technical systems <br>
-rwth aachen university <br>
-[cats.rwth-aachen.de](https://www.cats.rwth-aachen.de) <br>
+# .publications {#publications}
+{% if bib.journal_articles.size > 0 %}
+## .journal articles {#journal-articles}
+{% include bibliography.html items=bib.journal_articles %}
+{% endif %}
+{% if bib.conference_proceedings.size > 0 %}
+## .conference proceedings {#conference-proceedings}
+{% include bibliography.html items=bib.conference_proceedings %}
+{% endif %}
+
+# .presentations {#presentations}
+{% include bibliography.html items=bib.presentations %}
+
+# .theses {#theses}
+{% include bibliography.html items=bib.theses hide_authors="true" %}

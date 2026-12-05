@@ -1,0 +1,42 @@
+# analogue photos – shown as random page background and in the gallery (/photos/).
+# put the image files into /files/photos/ (see script/add-photo to resize scans).
+#
+#   - file: lisbon-2023.jpg          # file name in /files/photos/
+#     thumb: lisbon-2023.jpg         # optional, file name in /files/photos/thumbs/
+#     location: lisbon, portugal
+#     year: 2023
+#     note: tram 28 on a foggy morning. kodak portra 400.   # optional
+#     background: false              # optional – keep it in the gallery only
+#
+# newest first is a good order – the gallery shows them as listed.
+# while this list is empty the site just stays plain white.
+
+- file: berlin-2026-1.jpg
+  thumb: berlin-2026-1.jpg
+  location: "berlin, germany"
+  year: 2026
+  note: "moving staircases at the central station"
+
+- file: milan-2026-1.jpg
+  thumb: milan-2026-1.jpg
+  location: "milan, italy"
+  year: 2026
+  note: "tennis court of an inner courtyard in cittá studi"
+
+- file: new-york-city-2026-1.jpg
+  thumb: new-york-city-2026-1.jpg
+  location: "new york city, united states"
+  year: 2026
+  note: "three newspaper boxes giving each other company"
+
+- file: london-2024-1.jpg
+  thumb: london-2024-1.jpg
+  location: "london, united kingdom"
+  year: 2024
+  note: "apple ad poster at haggerston park"
+
+- file: vancouver-2024-1.jpg
+  thumb: vancouver-2024-1.jpg
+  location: "vancouver, canada"
+  year: 2024
+  note: "hang hing herbal medicine co. in chinatown"

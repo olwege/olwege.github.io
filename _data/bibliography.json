@@ -1,0 +1,149 @@
+{
+  "journal_articles": [],
+  "conference_proceedings": [
+    {
+      "key": "wege2022truss",
+      "kind": "inproceedings",
+      "year": 2022,
+      "sort": "2022-00-00",
+      "title": "topology optimization of truss structures to redesign solid components",
+      "authors": [
+        {
+          "name": "o. wege",
+          "me": true
+        }
+      ],
+      "details": "engineering conferences (master's course) · university of applied sciences düsseldorf · düsseldorf, germany",
+      "links": [
+        {
+          "label": "pdf",
+          "url": "/files/docs/Wege2022_Article_TrussOptimization_en.pdf"
+        },
+        {
+          "label": "more",
+          "url": "/content/bachelor-thesis"
+        }
+      ]
+    }
+  ],
+  "presentations": [
+    {
+      "key": "wege2024deutschlandpreis",
+      "kind": "talk",
+      "year": 2024,
+      "sort": "2024-11-14",
+      "title": "erweiterung der multi-level hp finite cell methode für eine effiziente thermo-viskoplastische analyse",
+      "authors": [
+        {
+          "name": "o. wege",
+          "me": true
+        }
+      ],
+      "details": "talk · deutschlandpreis 2024 des fachbereichstags maschinenbau · kaiserslautern, germany · 14 nov · in german",
+      "links": [
+        {
+          "label": "slides",
+          "url": "/files/docs/Wege2024_ThesisPresentation_ger.pdf"
+        }
+      ]
+    },
+    {
+      "key": "wege2024wccm",
+      "kind": "talk",
+      "year": 2024,
+      "sort": "2024-07-26",
+      "title": "an improved multi-level hp finite cell method for efficient thermo-viscoplastic analyses",
+      "authors": [
+        {
+          "name": "o. wege",
+          "me": true
+        },
+        {
+          "name": "j. n. schmäke",
+          "me": false
+        },
+        {
+          "name": "m. ruess",
+          "me": false
+        }
+      ],
+      "details": "talk · 16th world congress on computational mechanics and 4th pan american congress on computational mechanics (wccm-panacm 2024) · vancouver, canada · 26 jul",
+      "links": [
+        {
+          "label": "slides",
+          "url": "/files/docs/Wege2024_ThesisPresentation_en.pdf"
+        }
+      ]
+    },
+    {
+      "key": "wege2022poster",
+      "kind": "poster",
+      "year": 2022,
+      "sort": "2022-00-00",
+      "title": "topology optimization of truss structures to redesign solid components",
+      "authors": [
+        {
+          "name": "o. wege",
+          "me": true
+        }
+      ],
+      "details": "poster · engineering conferences (master's course), university of applied sciences düsseldorf · düsseldorf, germany",
+      "links": [
+        {
+          "label": "poster",
+          "url": "/files/docs/Wege2022_Poster_TrussOptimization_en.pdf"
+        }
+      ]
+    }
+  ],
+  "theses": [
+    {
+      "key": "wege2024msc",
+      "kind": "thesis",
+      "year": 2024,
+      "sort": "2024-03-20",
+      "title": "extension of the multi-level hp finite cell method for efficient thermo-viscoplastic analysis",
+      "authors": [
+        {
+          "name": "o. wege",
+          "me": true
+        }
+      ],
+      "details": "master's thesis · university of applied sciences düsseldorf · supervised by m. ruess",
+      "links": [
+        {
+          "label": "pdf",
+          "url": "/files/docs/Wege2024_Thesis_MlhpFcmTvp_en.pdf"
+        },
+        {
+          "label": "more",
+          "url": "/content/master-thesis"
+        }
+      ]
+    },
+    {
+      "key": "wege2022beng",
+      "kind": "thesis",
+      "year": 2022,
+      "sort": "2022-02-00",
+      "title": "topologieoptimierung von gitterstrukturen zum design solider leichtbaukomponenten",
+      "authors": [
+        {
+          "name": "o. wege",
+          "me": true
+        }
+      ],
+      "details": "bachelor's thesis · university of applied sciences düsseldorf · supervised by m. ruess · in german",
+      "links": [
+        {
+          "label": "pdf",
+          "url": "/files/docs/Wege2022_Thesis_TrussOptimization_ger.pdf"
+        },
+        {
+          "label": "more",
+          "url": "/content/bachelor-thesis"
+        }
+      ]
+    }
+  ]
+}

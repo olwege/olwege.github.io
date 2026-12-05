@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""add a scan to the gallery: resize it and list it in _data/photos.yml.
+
+usage (from the repository root):
+  script/add-photo SCAN LOCATION YEAR [NOTE] [--no-background]
+
+example:
+  script/add-photo ~/scans/roll12_07.tif "lisbon, portugal" 2023 "kodak portra 400"
+
+writes files/photos/<location>-<year>-<n>.jpg (2400 px long edge) and a
+900 px thumbnail in files/photos/thumbs/, and adds the entry at the top of
+_data/photos.yml. requires: pip install pillow
+"""
+
+import argparse
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+from PIL import Image, ImageOps
+
+ROOT = Path(__file__).resolve().parent.parent
+PHOTOS = ROOT / "files" / "photos"
+THUMBS = PHOTOS / "thumbs"
+DATA = ROOT / "_data" / "photos.yml"
+FULL_PX, THUMB_PX = 2400, 900
+
+
+def slug(text):
+    text = text.lower().split(",")[0]
+    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
+        text = text.replace(a, b)
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-") or "photo"
+
+
+def save(img, path, px, quality):
+    img = img.copy()
+    img.thumbnail((px, px), Image.LANCZOS)
+    img.save(path, "JPEG", quality=quality, optimize=True, progressive=True)
+
+
+def main():
+    ap = argparse.ArgumentParser(description="add a scan to the photo gallery")
+    ap.add_argument("scan")
+    ap.add_argument("location")
+    ap.add_argument("year", type=int)
+    ap.add_argument("note", nargs="?", default="")
+    ap.add_argument("--no-background", action="store_true",
+                    help="show it in the gallery only, never as page background")
+    a = ap.parse_args()
+
+    THUMBS.mkdir(parents=True, exist_ok=True)
+    base = f"{slug(a.location)}-{a.year}"
+    n = 1
+    while (PHOTOS / f"{base}-{n}.jpg").exists():
+        n += 1
+    name = f"{base}-{n}.jpg"
+
+    img = ImageOps.exif_transpose(Image.open(a.scan)).convert("RGB")
+    save(img, PHOTOS / name, FULL_PX, 85)
+    save(img, THUMBS / name, THUMB_PX, 80)
+
+    q = lambda s: json.dumps(s.lower(), ensure_ascii=False)   # valid yaml string
+    entry = (f"- file: {name}\n  thumb: {name}\n  location: {q(a.location)}\n"
+             f"  year: {a.year}\n"
+             + (f"  note: {q(a.note)}\n" if a.note else "")
+             + ("  background: false\n" if a.no_background else ""))
+
+    text = DATA.read_text(encoding="utf-8")
+    lines = text.splitlines(keepends=True)
+    # comments stay on top, the new photo goes first
+    i = 0
+    while i < len(lines) and (lines[i].startswith("#") or not lines[i].strip()):
+        i += 1
+    header = "".join(lines[:i]).rstrip("\n") + "\n\n"
+    body = "".join(lines[i:]).strip()
+    body = "" if body == "[]" else body + "\n"
+    DATA.write_text(header + entry + ("\n" + body if body else ""), encoding="utf-8")
+    print(f"added files/photos/{name} (+ thumbnail) to _data/photos.yml")
+
+
+if __name__ == "__main__":
+    main()

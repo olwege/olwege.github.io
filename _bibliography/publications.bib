@@ -1,0 +1,34 @@
+% journal articles (@article) and conference proceedings (@inproceedings).
+% write entries in normal bibtex casing – the website and pdf lowercase everything.
+%
+% custom link fields (all optional, rendered as [label] links):
+%   pdf    = {/files/docs/...pdf}    local or absolute url
+%   doi    = {10.xxxx/...}           rendered as [doi]
+%   url    = {https://...}           rendered as [link]
+%   web    = {/content/...}          a detail page on this site, rendered as [more]
+%
+% example journal article:
+%
+%   article{wege2027example,
+%     author  = {Wege, Oliver and Ruess, Martin},
+%     title   = {A Title},
+%     journal = {Computational Mechanics},
+%     volume  = {80},
+%     number  = {2},
+%     pages   = {1--20},
+%     year    = {2027},
+%     doi     = {10.1007/...},
+%   }
+%
+% (remove the leading "%" and add the "@" in front of "article" to activate it.)
+
+@inproceedings{wege2022truss,
+  author       = {Wege, Oliver},
+  title        = {Topology Optimization of Truss Structures to Redesign Solid Components},
+  booktitle    = {Engineering Conferences (master's course)},
+  organization = {University of Applied Sciences Düsseldorf},
+  address      = {Düsseldorf, Germany},
+  year         = {2022},
+  pdf          = {/files/docs/Wege2022_Article_TrussOptimization_en.pdf},
+  web          = {/content/bachelor-thesis},
+}

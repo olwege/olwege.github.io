@@ -1,23 +1,17 @@
-// Breakpoints
-$large-breakpoint: 64em !default;
-$medium-breakpoint: 42em !default;
+// breakpoints
+$small-breakpoint: 42em !default;
 
-// Headers
-$header-heading-color: #DD4027 !default;
-$header-bg-color: #dce2e1!default;
-$header-bg-color-secondary: #dce2e1 !default;
+// layout
+$content-width: 46rem !default;
 
-// Text
-$section-headings-color: #131313 !default;
-$body-text-color: #606c71 !default;
-$body-link-color: #DD4027 !default;
-$blockquote-text-color: #819198 !default;
+// colors
+$bg-color: #ffffff !default;
+$text-color: #2b2b2b !default;
+$heading-color: #131313 !default;
+$muted-color: #6a6a6a !default;
+$accent-color: #DD4027 !default;   // links, title
+$rule-color: #d6d6d6 !default;
+$code-bg-color: #f4f4f4 !default;
 
-// Code
-$code-bg-color: #f3f6fa !default;
-$code-text-color: #567482 !default;
-
-// Borders
-$border-color: #dce6f0 !default;
-$table-border-color: #e9ebec !default;
-$hr-border-color: #eff0f1 !default;
+// type
+$font-mono: "rec mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace !default;

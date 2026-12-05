@@ -1,6 +1,27 @@
 theme: jekyll-theme-cayman
 title: oliver wege
-name: hello heyhey
-description: projects
+description: computational engineering · rwth aachen university
+url: https://olwege.github.io
+lang: en
 show_downloads: false
 google_analytics: false
+
+# background photos from _data/photos.yml:
+#   window – photo fills the screen, the page sits on it like a window
+#   band   – photo as a wide strip above the page
+photo_style: window
+
+# license shown in the footer – see README.md for alternatives
+license:
+  name: cc by-nc-sa 4.0
+  url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - jekyll-theme-cayman.gemspec
+  - script
+  - README.md
+  - node_modules
+  - vendor
+  - files/imgs/thumbnailer.tex
