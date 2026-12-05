@@ -1,7 +1,8 @@
 {%- comment -%}
   random background photo from _data/photos.yml with a caption.
   used three times in the layout: part="image" (before the page),
-  part="caption" (top of the page), part="script" (end of body).
+  part="caption" (top of the page: "photo taken in <city> - see more",
+  or the full "<location>, <year>" on the photos page), part="script" (end of body).
   a random photo is picked on every page load; without javascript the first one is shown.
 {%- endcomment -%}
 {%- assign bg_photos = site.data.photos | where_exp: "p", "p.background != false" -%}
@@ -18,15 +19,23 @@
   document.getElementById("backdrop-img").src = "{{ '/files/photos/' | relative_url }}" + bgPhoto.file;
 </script>
 {%- elsif include.part == "caption" %}
-<p class="backdrop-caption" id="backdrop-caption">photo taken in <span class="loc">{{ first.location }}</span>, <span class="yr">{{ first.year }}</span>{% unless page.url contains '/photos' %} · <a href="{{ '/photos/' | relative_url }}">see more</a>{% endunless %}</p>
+{%- if page.url contains '/photos' %}
+<p class="backdrop-caption" id="backdrop-caption" data-full="true">photo taken in <span class="loc">{{ first.location }}</span>, <span class="yr">{{ first.year }}</span></p>
+{%- else %}
+<p class="backdrop-caption" id="backdrop-caption">photo taken in <span class="loc">{{ first.location | split: "," | first }}</span> - <a href="{{ '/photos/' | relative_url }}">see more</a></p>
+{%- endif %}
 {%- elsif include.part == "script" %}
 <script>
   (function () {
     var p = window.bgPhoto;
     if (!p) return;
     var c = document.getElementById("backdrop-caption");
-    c.querySelector(".loc").textContent = p.location;
-    c.querySelector(".yr").textContent = p.year;
+    if (c.dataset.full) {
+      c.querySelector(".loc").textContent = p.location;
+      c.querySelector(".yr").textContent = p.year;
+    } else {
+      c.querySelector(".loc").textContent = p.location.split(",")[0];
+    }
   })();
 </script>
 {%- endif -%}

@@ -1,17 +1,16 @@
 // breakpoints
-$small-breakpoint: 42em !default;
+$small-breakpoint: 40em !default;
 
 // layout
-$content-width: 46rem !default;
+$content-width: 48rem !default;
 
 // colors
 $bg-color: #ffffff !default;
-$text-color: #2b2b2b !default;
-$heading-color: #131313 !default;
-$muted-color: #6a6a6a !default;
+$text-color: #222222 !default;
+$heading-color: #000000 !default;
+$muted-color: #666666 !default;
 $accent-color: #DD4027 !default;   // links, title
-$rule-color: #d6d6d6 !default;
-$code-bg-color: #f4f4f4 !default;
+$rule-color: #cccccc !default;
 
-// type
-$font-mono: "rec mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace !default;
+// type: whatever monospace font the system has
+$font-mono: Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace !default;

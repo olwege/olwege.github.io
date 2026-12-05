@@ -5,7 +5,6 @@
 {% seo %}
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#ffffff">
-    <link rel="preload" href="{{ '/assets/fonts/RecursiveMonoLnrSt-Regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
   </head>
@@ -22,18 +21,25 @@
         <h1 class="project-name">.{{ page.title }}</h1>
         {%- endif %}
         <p class="project-tagline">{{ page.description | default: site.description }}</p>
+        <nav class="site-nav">
+          <a href="{{ '/#cv' | relative_url }}">[cv]</a>
+          <a href="{{ '/#publications' | relative_url }}">[publications]</a>
+          <a href="{{ '/#presentations' | relative_url }}">[presentations]</a>
+          <a href="{{ '/#theses' | relative_url }}">[theses]</a>
+          <a href="{{ '/photos/' | relative_url }}">[photos]</a>
+          <a href="{{ '/files/docs/wege_publications.pdf' | relative_url }}">[pdf]</a>
+        </nav>
       </header>
 
       <main id="content" class="main-content" role="main">
         {{ content }}
       </main>
 
+      <hr>
       <footer class="site-footer">
-        <span>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</span>
-        {%- if site.license %}
-        <span>content licensed under <a href="{{ site.license.url }}" rel="license">{{ site.license.name }}</a> unless noted otherwise</span>
-        {%- endif %}
-        <span>last updated {{ site.time | date: '%d %b %Y' | downcase }}</span>
+        (c) {{ site.time | date: '%Y' }} {{ site.title }}
+        {%- if site.license %} | <a href="{{ site.license.url }}" rel="license">{{ site.license.name }}</a>{% endif %}
+        | last updated {{ site.time | date: '%Y-%m-%d' }}
       </footer>
     </div>
     {% include photo-backdrop.html part="script" %}

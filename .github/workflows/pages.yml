@@ -32,7 +32,7 @@ jobs:
           pip install bibtexparser==1.4.3
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            latexmk texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+            latexmk texlive-latex-recommended texlive-latex-extra texlive-pictures lmodern
 
       - name: build publication lists
         run: python3 _bibliography/build.py

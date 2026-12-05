@@ -6,22 +6,26 @@ personal page, built with jekyll on github pages.
 
 ```
 index.md                    home: intro, cv, publications, presentations, theses
-content/*.md                detail pages (bachelor / master thesis)
+content/*.md                redirects from old urls (linked from the university page)
 _bibliography/*.bib         the source of truth for all lists
 _bibliography/build.py      turns the .bib files into _data/bibliography.json + the pdf
-_bibliography/template.tex  layout of the pdf
+_bibliography/template.tex  layout of the pdf (cv style, pdflatex)
 _includes/bibliography.html layout of a list on the website
-files/docs/                 pdfs (put your cv here as wege_cv.pdf)
+files/docs/                 cv (wege_cv.pdf), bachelor thesis + poster, generated list
 ```
 
 ## .adding a publication, talk or thesis
 
 1. add an entry to `_bibliography/publications.bib` (`@article` → journal articles,
-   `@inproceedings` → conference proceedings), `presentations.bib` or `theses.bib`.
-   the comments at the top of each file list the supported fields.
-   write normal bibtex casing – the website and pdf lowercase everything.
-2. put any pdf into `files/docs/` and reference it, e.g. `pdf = {/files/docs/....pdf}`.
-3. push. the workflow in `.github/workflows/pages.yml` rebuilds the lists and the
+   `@inproceedings` → conference proceedings, `@misc` → preprints),
+   `presentations.bib` or `theses.bib`. the comments at the top of each file
+   list the supported fields. write normal bibtex casing – the website
+   lowercases everything, the pdf keeps it.
+2. link only permanent identifiers: `doi`, `eprint` (arxiv) or `urn`. documents
+   are not hosted here, except the bachelor thesis and its poster.
+3. when a preprint is published: change `@misc` to `@article` or
+   `@inproceedings`, add `journal`/`booktitle` and the `doi`.
+4. push. the workflow in `.github/workflows/pages.yml` rebuilds the lists and the
    pdf (`files/docs/wege_publications.pdf`) and deploys the site.
 
 one-time setup: repository settings → pages → build and deployment → source:
@@ -31,7 +35,7 @@ to preview locally:
 
 ```sh
 pip install bibtexparser==1.4.3      # once
-python3 _bibliography/build.py       # json + pdf (pdf needs xelatex + latexmk)
+python3 _bibliography/build.py       # json + pdf (pdf needs pdflatex + latexmk)
 script/server                        # = build.py + bundle exec jekyll serve
 ```
 
@@ -43,7 +47,7 @@ regenerate them.
 
 analogue photos live in `files/photos/` and are listed in `_data/photos.yml`
 (location, year, optional note). each page load picks a random one as
-background, captioned "photo taken in <location>, <year> · see more", which
+background, captioned "photo taken in <city> · see more", which
 links to the gallery at `/photos/`.
 
 ```sh
@@ -60,8 +64,7 @@ plain white.
 
 ## .license
 
-the footer says "content licensed under cc by-nc-sa 4.0 unless noted otherwise"
-(set in `_config.yml` → `license`). alternatives:
+the footer links "cc by-nc-sa 4.0" (set in `_config.yml` → `license`). alternatives:
 
 - **cc by-nc-sa 4.0** (current) – reuse with attribution, non-commercial only,
   and adaptations must be shared under the same license.
@@ -71,6 +74,4 @@ the footer says "content licensed under cc by-nc-sa 4.0 unless noted otherwise"
 - **all rights reserved** – set `license:` to nothing and the footer shows just
   "© year oliver wege".
 
-papers published with a publisher keep the publisher's license – the
-"unless noted otherwise" covers that. the recursive font is under the sil open
-font license (`assets/fonts/OFL.txt`).
+papers published with a publisher keep the publisher's license.

@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
 title: oliver wege
-description: computational engineering · rwth aachen university
+description: computational engineering, rwth aachen university
 url: https://olwege.github.io
 lang: en
 show_downloads: false
@@ -24,4 +24,3 @@ exclude:
   - README.md
   - node_modules
   - vendor
-  - files/imgs/thumbnailer.tex
