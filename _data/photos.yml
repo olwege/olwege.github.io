@@ -11,6 +11,30 @@
 # newest first is a good order – the gallery shows them as listed.
 # while this list is empty the site just stays plain white.
 
+- file: carcans-plage-2024-1.jpg
+  thumb: carcans-plage-2024-1.jpg
+  location: "carcans plage, france"
+  year: 2024
+  note: "the ocean hiding behind a sand dune"
+
+- file: vienna-2025-1.jpg
+  thumb: vienna-2025-1.jpg
+  location: "vienna, austria"
+  year: 2025
+  note: "a restaurant waiting for the next day to begin"
+
+- file: new-york-city-2026-2.jpg
+  thumb: new-york-city-2026-2.jpg
+  location: "new york city, united states"
+  year: 2026
+  note: "stairs under construction leading up to the high line park"
+
+- file: duesseldorf-2026-1.jpg
+  thumb: duesseldorf-2026-1.jpg
+  location: "düsseldorf, germany"
+  year: 2026
+  note: "painted wall ad in pempelfort"
+
 - file: berlin-2026-1.jpg
   thumb: berlin-2026-1.jpg
   location: "berlin, germany"
