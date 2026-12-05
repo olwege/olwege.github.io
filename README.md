@@ -74,4 +74,5 @@ the footer links "cc by-nc-sa 4.0" (set in `_config.yml` → `license`). alterna
 - **all rights reserved** – set `license:` to nothing and the footer shows just
   "© year oliver wege".
 
-papers published with a publisher keep the publisher's license.
+papers published with a publisher keep the publisher's license. the
+recursive font is under the sil open font license (`assets/fonts/OFL.txt`).

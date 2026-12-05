@@ -11,6 +11,7 @@ $heading-color: #000000 !default;
 $muted-color: #666666 !default;
 $accent-color: #DD4027 !default;   // links, title
 $rule-color: #cccccc !default;
+$header-bg-color: #ececec !default; // behind the section headers
 
-// type: whatever monospace font the system has
-$font-mono: Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace !default;
+// type: recursive sans linear, falling back to the system's monospace font
+$font-mono: "recursive", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace !default;

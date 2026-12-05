@@ -1,6 +1,30 @@
-// plain monospaced page. no web fonts, no effects.
+// plain page, no effects.
 @import "normalize";
 @import "variables";
+
+// recursive sans linear: code-like letter shapes, but proportional widths.
+// self-hosted (sil open font license, see /assets/fonts/OFL.txt).
+@font-face {
+  font-family: "recursive";
+  src: url("../fonts/RecursiveSansLnrSt-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "recursive";
+  src: url("../fonts/RecursiveSansLnrSt-Italic.woff2") format("woff2");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "recursive";
+  src: url("../fonts/RecursiveSansLnrSt-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
 
 @mixin small {
   @media screen and (max-width: #{$small-breakpoint}) {
@@ -85,7 +109,11 @@ hr {
     color: $heading-color;
   }
 
-  h1 { font-size: 1.15em; }
+  h1 {
+    font-size: 1.15em;
+    padding: 0.1em 0.4em;
+    background-color: $header-bg-color;
+  }
   h2 { color: $muted-color; margin-top: 1.5rem; }
 
   p {
