@@ -4,7 +4,7 @@ title: oliver wege
 ---
 {%- assign bib = site.data.bibliography -%}
 
-hi, i'm oliver, phd student in computational engineering at the chair for [computational analysis of technical systems](https://www.cats.rwth-aachen.de), rwth aachen university. you can find me on [the university webpage](https://www.cats.rwth-aachen.de/cms/cats/der-lehrstuhl/team/~bkckdt/wege-oliver/?lidx=1&allou=1) and on [orcid](https://orcid.org/0009-0003-9177-4131). emails are always welcome at [wege@cats.rwth-aachen.de](mailto:wege@cats.rwth-aachen.de) :)
+hi, i'm oliver, a mechanical engineer and phd student in computational engineering science at [cats](https://www.cats.rwth-aachen.de), rwth aachen university. you can find more about me on [the institute webpage](https://www.cats.rwth-aachen.de/cms/cats/der-lehrstuhl/team/~bkckdt/wege-oliver/?lidx=1&allou=1) and on [orcid](https://orcid.org/0009-0003-9177-4131). emails are always welcome at [wege@cats.rwth-aachen.de](mailto:wege@cats.rwth-aachen.de) :)
 
 # .curriculum vitae {#cv}
 my cv is available as [pdf](/files/docs/wege_cv.pdf).

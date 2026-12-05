@@ -1,10 +1,9 @@
 ---
 layout: default
 title: photos
-description: analogue photography, a small gallery
+description: analogue photography, my small gallery
 permalink: /photos/
 ---
-i also shoot film as a hobby. here are a few frames, newest first.
 
 {% assign photos = site.data.photos %}
 {%- if photos.size > 0 -%}
