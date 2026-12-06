@@ -1,6 +1,0 @@
-#!/bin/sh
-# rebuild the publication lists, then serve the site locally.
-set -e
-
-python3 _bibliography/build.py
-bundle exec jekyll serve

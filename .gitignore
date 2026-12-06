@@ -1,9 +1,1 @@
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
 .DS_Store
-_bibliography/*.aux
-_bibliography/*.log
-__pycache__/
-.venv/

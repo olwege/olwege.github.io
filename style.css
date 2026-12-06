@@ -1,0 +1,59 @@
+body {
+  max-width: 42em;
+  margin: 0 auto;
+  padding: 0 1em;
+  line-height: 1.45;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* publications, talks, theses: year on the left, entry next to it */
+dt {
+  float: left;
+  clear: left;
+  width: 3.5em;
+}
+
+dd {
+  margin: 0 0 0.9em 3.5em;
+}
+
+/* random photo on the home page, from photo.js */
+#random-photo {
+  float: right;
+  width: 20em;
+  max-width: 45%;
+  margin: 1em 0 1em 1em;
+  font-size: small;
+}
+
+/* photos page */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12em, 1fr));
+  gap: 1.5em 1em;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+hr {
+  clear: both;
+}
+
+/* photo viewer: full window width */
+body.wide {
+  max-width: none;
+}
+
+.wide figure {
+  margin: 0;
+}
+
+.wide figure img {
+  width: 100%;
+}

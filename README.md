@@ -1,78 +1,43 @@
 # olwege.github.io
 
-personal page, built with jekyll on github pages.
-
-## .structure
+plain html, no build step. github pages serves the files as they are
+(`.nojekyll` switches jekyll off).
 
 ```
-index.md                    home: intro, cv, publications, presentations, theses
-content/*.md                redirects from old urls (linked from the university page)
-_bibliography/*.bib         the source of truth for all lists
-_bibliography/build.py      turns the .bib files into _data/bibliography.json + the pdf
-_bibliography/template.tex  layout of the pdf (cv style, pdflatex)
-_includes/bibliography.html layout of a list on the website
-files/docs/                 cv (wege_cv.pdf), bachelor thesis + poster, generated list
+index.html          home
+publications.html   journal articles, conference proceedings, preprints, theses
+talks.html
+photos.html
+style.css
+photo.js            random photo on the home page, taken from photos.html
+viewer.html         full-width photo viewer (viewer.html#name), uses viewer.js
+files/              cv, bachelor thesis, poster
+photos/             full size (2400 px) and thumbs/ (900 px)
 ```
 
-## .adding a publication, talk or thesis
+the header and footer are the same in every page – change them in all five
+(including viewer.html).
+the heading of a subpage reads like a path: `oliver wege / talks`.
 
-1. add an entry to `_bibliography/publications.bib` (`@article` → journal articles,
-   `@inproceedings` → conference proceedings, `@misc` → preprints),
-   `presentations.bib` or `theses.bib`. the comments at the top of each file
-   list the supported fields. write normal bibtex casing – the website
-   lowercases everything, the pdf keeps it.
-2. link only permanent identifiers: `doi`, `eprint` (arxiv) or `urn`. documents
-   are not hosted here, except the bachelor thesis and its poster.
-3. when a preprint is published: change `@misc` to `@article` or
-   `@inproceedings`, add `journal`/`booktitle` and the `doi`.
-4. push. the workflow in `.github/workflows/pages.yml` rebuilds the lists and the
-   pdf (`files/docs/wege_publications.pdf`) and deploys the site.
+## adding a publication or talk
 
-one-time setup: repository settings → pages → build and deployment → source:
-**github actions**.
+copy an existing `<dt>` (the year) and `<dd>` (the entry) pair and edit it.
+the newest entry goes on top. link only permanent identifiers (doi, arxiv, urn).
 
-to preview locally:
+when a preprint gets published, move its `<dt>`/`<dd>` from "preprints" to
+"journal articles" (or a new "conference proceedings" section) and replace the
+arxiv link with the doi.
+
+## adding a photo
+
+make a 2400 px and a 900 px version of the scan, e.g. on a mac:
 
 ```sh
-pip install bibtexparser==1.4.3      # once
-python3 _bibliography/build.py       # json + pdf (pdf needs pdflatex + latexmk)
-script/server                        # = build.py + bundle exec jekyll serve
+sips -Z 2400 scan.jpg --out photos/lisbon-2023-1.jpg
+sips -Z 900  scan.jpg --out photos/thumbs/lisbon-2023-1.jpg
 ```
 
-the generated `_data/bibliography.json` and pdf are committed too, so the site
-also renders with the classic "deploy from a branch" pages build – it just won't
-regenerate them.
-
-## .photos
-
-analogue photos live in `files/photos/` and are listed in `_data/photos.yml`
-(location, year, optional note). each page load picks a random one as
-background, captioned "photo taken in <city> · see more", which
-links to the gallery at `/photos/`.
-
-```sh
-pip install pillow                   # once
-script/add-photo ~/scans/roll12_07.tif "lisbon, portugal" 2023 "kodak portra 400"
-```
-
-this resizes the scan (2400 px + a 900 px thumbnail) and adds the entry to the
-top of `_data/photos.yml`. add `--no-background` for gallery-only photos
-(portrait shots usually crop badly as background). `photo_style` in
-`_config.yml` switches between `window` (photo fills the screen, page on top)
-and `band` (photo strip above the page). with no photos listed, the site stays
-plain white.
-
-## .license
-
-the footer links "cc by-nc-sa 4.0" (set in `_config.yml` → `license`). alternatives:
-
-- **cc by-nc-sa 4.0** (current) – reuse with attribution, non-commercial only,
-  and adaptations must be shared under the same license.
-- **cc by 4.0** – anyone may reuse with attribution. common in academia,
-  compatible with most funder open-access policies.
-- **cc by-nc 4.0** – like the current one, but adaptations may use any license.
-- **all rights reserved** – set `license:` to nothing and the footer shows just
-  "© year oliver wege".
-
-papers published with a publisher keep the publisher's license. the
-recursive font is under the sil open font license (`assets/fonts/OFL.txt`).
+then copy a `<figure>` in `photos.html` (newest at the top) and adjust the
+name in the link (`viewer.html#lisbon-2023-1`) and image, the size, location,
+year and note (the `<i>` line). the viewer and the random photo on the home
+page pick up these figures automatically.
