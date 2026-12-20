@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<title>olwege.github.io</title>
+<subtitle>papers, talks and photos</subtitle>
+<link href="https://olwege.github.io/"/>
+<link rel="self" type="application/atom+xml" href="https://olwege.github.io/feed.xml"/>
+<id>https://olwege.github.io/</id>
+<updated>2026-12-05T12:09:00+01:00</updated>
+<author><name>oliver wege</name></author>
+<icon>https://olwege.github.io/favicon.ico</icon>
+<!-- newest entry first. to add one, copy an entry of the same kind and edit it.
+     dates look like 2026-12-19T12:00:00+01:00 (+02:00 in summer).
+     set the feed's <updated> above to the newest entry's date.
+     the content is html written with &lt; &gt; &amp; instead of < > & -->
+
+<entry>
+<title>new photo from new york city</title>
+<link href="https://olwege.github.io/viewer.html#new-york-city-2026-2"/>
+<id>https://olwege.github.io/viewer.html#new-york-city-2026-2</id>
+<published>2026-12-05T12:09:00+01:00</published>
+<updated>2026-12-05T12:09:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#new-york-city-2026-2&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/new-york-city-2026-2.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;new york city, united states, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;new york city, united states, 2026&lt;br&gt;
+&lt;i&gt;stairs under construction leading up to the high line park&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/new-york-city-2026-2.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from düsseldorf</title>
+<link href="https://olwege.github.io/viewer.html#duesseldorf-2026-1"/>
+<id>https://olwege.github.io/viewer.html#duesseldorf-2026-1</id>
+<published>2026-12-05T12:08:00+01:00</published>
+<updated>2026-12-05T12:08:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#duesseldorf-2026-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/duesseldorf-2026-1.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;düsseldorf, germany, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;düsseldorf, germany, 2026&lt;br&gt;
+&lt;i&gt;painted wall ad in pempelfort&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/duesseldorf-2026-1.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from berlin</title>
+<link href="https://olwege.github.io/viewer.html#berlin-2026-1"/>
+<id>https://olwege.github.io/viewer.html#berlin-2026-1</id>
+<published>2026-12-05T12:07:00+01:00</published>
+<updated>2026-12-05T12:07:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#berlin-2026-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/berlin-2026-1.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;berlin, germany, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;berlin, germany, 2026&lt;br&gt;
+&lt;i&gt;moving staircases at the central station&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/berlin-2026-1.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from milan</title>
+<link href="https://olwege.github.io/viewer.html#milan-2026-1"/>
+<id>https://olwege.github.io/viewer.html#milan-2026-1</id>
+<published>2026-12-05T12:06:00+01:00</published>
+<updated>2026-12-05T12:06:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#milan-2026-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/milan-2026-1.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;milan, italy, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;milan, italy, 2026&lt;br&gt;
+&lt;i&gt;tennis court of an inner courtyard in cittá studi&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/milan-2026-1.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from new york city</title>
+<link href="https://olwege.github.io/viewer.html#new-york-city-2026-1"/>
+<id>https://olwege.github.io/viewer.html#new-york-city-2026-1</id>
+<published>2026-12-05T12:05:00+01:00</published>
+<updated>2026-12-05T12:05:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#new-york-city-2026-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/new-york-city-2026-1.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;new york city, united states, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;new york city, united states, 2026&lt;br&gt;
+&lt;i&gt;three newspaper boxes keeping each other company&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/new-york-city-2026-1.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from vienna</title>
+<link href="https://olwege.github.io/viewer.html#vienna-2025-1"/>
+<id>https://olwege.github.io/viewer.html#vienna-2025-1</id>
+<published>2026-12-05T12:04:00+01:00</published>
+<updated>2026-12-05T12:04:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#vienna-2025-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/vienna-2025-1.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;vienna, austria, 2025&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;vienna, austria, 2025&lt;br&gt;
+&lt;i&gt;restaurant waiting for the next day to begin&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/vienna-2025-1.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from carcans plage</title>
+<link href="https://olwege.github.io/viewer.html#carcans-plage-2024-1"/>
+<id>https://olwege.github.io/viewer.html#carcans-plage-2024-1</id>
+<published>2026-12-05T12:03:00+01:00</published>
+<updated>2026-12-05T12:03:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#carcans-plage-2024-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/carcans-plage-2024-1.jpg&quot; width=&quot;900&quot; height=&quot;611&quot; alt=&quot;carcans plage, france, 2024&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;carcans plage, france, 2024&lt;br&gt;
+&lt;i&gt;the ocean hiding behind a sand dune&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/carcans-plage-2024-1.jpg" width="900" height="611"/>
+</entry>
+
+<entry>
+<title>new photo from london</title>
+<link href="https://olwege.github.io/viewer.html#london-2024-1"/>
+<id>https://olwege.github.io/viewer.html#london-2024-1</id>
+<published>2026-12-05T12:02:00+01:00</published>
+<updated>2026-12-05T12:02:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#london-2024-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/london-2024-1.jpg&quot; width=&quot;900&quot; height=&quot;596&quot; alt=&quot;london, united kingdom, 2024&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;london, united kingdom, 2024&lt;br&gt;
+&lt;i&gt;apple ad poster at haggerston park&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/london-2024-1.jpg" width="900" height="596"/>
+</entry>
+
+<entry>
+<title>new photo from vancouver</title>
+<link href="https://olwege.github.io/viewer.html#vancouver-2024-1"/>
+<id>https://olwege.github.io/viewer.html#vancouver-2024-1</id>
+<published>2026-12-05T12:01:00+01:00</published>
+<updated>2026-12-05T12:01:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#vancouver-2024-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/vancouver-2024-1.jpg&quot; width=&quot;900&quot; height=&quot;612&quot; alt=&quot;vancouver, canada, 2024&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;vancouver, canada, 2024&lt;br&gt;
+&lt;i&gt;hang hing herbal medicine co. in chinatown&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/vancouver-2024-1.jpg" width="900" height="612"/>
+</entry>
+
+<entry>
+<title>new paper on the triple dexel model as a basis for numerical analysis on time-dependent domains</title>
+<link href="https://doi.org/10.1016/j.finel.2026.104650"/>
+<id>https://doi.org/10.1016/j.finel.2026.104650</id>
+<published>2026-12-01T12:01:00+01:00</published>
+<updated>2026-12-01T12:01:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;the triple dexel model as a basis for numerical analysis on time-dependent domains&lt;/b&gt;&lt;br&gt;
+f. backhaus, o. wege, a. delgadillo, a. lorenz, n. hosters&lt;br&gt;
+&lt;i&gt;finite elements in analysis and design&lt;/i&gt; 262, 104650 (2026)&lt;/p&gt;
+&lt;p&gt;In this paper, we introduce an efficient and straightforward coupling between a Triple Dexel Model (TDM) and the Finite Element Method (FEM) via an Immersed Boundary Method (IBM) approach, enabling numerical process analysis directly on the Cartesian background grid used for geometrical verification in Computer Aided Manufacturing (CAM) workflows. This avoids costly remeshing on time-dependent domains and establishes a direct link between geometry verification and physics-based simulation within a single framework. Our method integrates the numerical analysis of process-governing physics, such as temperature fields, within the CAM framework, laying the groundwork for future process planning, optimization loops, and extensions towards additional physics such as stress analysis. By combining geometrical verification with numerical analysis, we aim to improve quality assurance and manufacturing workflows, allowing the wealth of advanced techniques developed in both fields to be utilized jointly. We demonstrate the approach on a heat flow analysis, first on a simple case to illustrate the coupling, and then on a more complex repair scenario with irregular geometry to show the method’s applicability beyond trivial cases. The results are validated against a boundary-fitted FEM solution, showing good agreement. These findings highlight the potential of this integration for developing more adaptive and autonomous CAM systems in the future.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1016/j.finel.2026.104650&quot;&gt;doi:10.1016/j.finel.2026.104650&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new paper on efficient thermo-viscoplastic analysis using a multi-level hp-finite cell method with non-negative moment fitting</title>
+<link href="https://doi.org/10.1016/j.finel.2026.104655"/>
+<id>https://doi.org/10.1016/j.finel.2026.104655</id>
+<published>2026-12-01T12:00:00+01:00</published>
+<updated>2026-12-01T12:00:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;efficient thermo-viscoplastic analysis using a multi-level hp-finite cell method with non-negative moment fitting&lt;/b&gt;&lt;br&gt;
+j. n. schmäke, o. wege, m. ruess&lt;br&gt;
+&lt;i&gt;finite elements in analysis and design&lt;/i&gt; 262, 104655 (2026)&lt;/p&gt;
+&lt;p&gt;An extension of the multi-level &lt;i&gt;hp&lt;/i&gt;-Finite Cell Method is proposed for the simulation of thermo-viscoplastic problems with temperature-dependent material behavior. The approach combines hierarchical adaptive refinement with a non-negative moment fitting (NNMF) quadrature scheme for efficient and robust integration of non-linear, history-dependent constitutive models on cut cells. The NNMF formulation yields sparse, positive quadrature rules that significantly reduce the number of integration points while maintaining stability and accuracy. An error-indicator-driven &lt;i&gt;h&lt;/i&gt;-refinement strategy enables localized resolution of pronounced solution gradients through successive adaptive refinement cycles. The framework is implemented within a partitioned thermo-mechanical scheme that accounts for temperature-dependent mechanical behavior while restricting the thermal model to stationary heat conduction and neglecting heat generation due to inelastic dissipation. The methodology is evaluated on benchmark and application-oriented examples. The results demonstrate improved accuracy and substantial computational savings compared to the established adaptive space-tree integration.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1016/j.finel.2026.104655&quot;&gt;doi:10.1016/j.finel.2026.104655&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new talk on adaptive simplex meshes for time-continuous space-time finite elements</title>
+<link href="https://olwege.github.io/talks.html"/>
+<id>https://olwege.github.io/talks.html#2026-07-23</id>
+<published>2026-07-23T12:00:00+02:00</published>
+<updated>2026-07-23T12:00:00+02:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;adaptive simplex meshes for time-continuous space-time finite elements&lt;/b&gt;&lt;br&gt;
+o. wege, n. hosters, m. behr&lt;br&gt;
+&lt;i&gt;17th world congress on computational mechanics and 10th european congress on computational methods in applied sciences and engineering (wccm-eccomas 2026)&lt;/i&gt;&lt;br&gt;
+munich, germany, 23 jul 2026&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/talks.html&quot;&gt;all talks&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new talk on space-time finite element mesh generation and adaption for fluid dynamics</title>
+<link href="https://olwege.github.io/talks.html"/>
+<id>https://olwege.github.io/talks.html#2026-06-05</id>
+<published>2026-06-05T12:00:00+02:00</published>
+<updated>2026-06-05T12:00:00+02:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;space-time finite element mesh generation and adaption for fluid dynamics&lt;/b&gt;&lt;br&gt;
+o. wege, n. hosters, m. behr&lt;br&gt;
+&lt;i&gt;workshop on triangulations and more general meshes for space-time applications, computational geometry week (cg week 2026)&lt;/i&gt;&lt;br&gt;
+new brunswick, nj, usa, 5 jun 2026&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/talks.html&quot;&gt;all talks&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new preprint on marking strategies for adaptive mesh refinement: an efficiency-focused benchmark study for steady solid and fluid mechanics problems</title>
+<link href="https://arxiv.org/abs/2605.05234"/>
+<id>https://arxiv.org/abs/2605.05234</id>
+<published>2026-04-30T12:00:00+02:00</published>
+<updated>2026-04-30T12:00:00+02:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;marking strategies for adaptive mesh refinement: an efficiency-focused benchmark study for steady solid and fluid mechanics problems&lt;/b&gt;&lt;br&gt;
+o. wege, k. atak, m. behr, n. hosters&lt;br&gt;
+&lt;i&gt;preprint&lt;/i&gt;, arxiv:2605.05234 (2026)&lt;/p&gt;
+&lt;p&gt;Adaptive mesh refinement (AMR) is indispensable for efficient finite element analyses. However, its performance depends not only on the refinement itself but also on strategy to mark elements for refinement and the way it is tuned. This work compares classical marking methods (maximum, Dörfler bulk-chasing, quantile) with non-classical, statistically based approaches (z-score, Isolation Forest), all driven by the residual-based Kelly error estimator and tested on steady solid and fluid mechanics problems. The study finds quantile and z-score markings to be the most robust, Dörfler effective for large bulk parameters, and maximum marking sensitive to irregular fields. Isolation Forest can rival top classical methods with a high contamination level but may fail under aggressive settings. These results offer practical guidance for selecting marking strategies that balance refinement aggressiveness and computational cost in adaptive FEM workflows.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://arxiv.org/abs/2605.05234&quot;&gt;arxiv:2605.05234&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new talk on adaptive finite elements on time-continuous space-time meshes</title>
+<link href="https://olwege.github.io/talks.html"/>
+<id>https://olwege.github.io/talks.html#2026-04-23</id>
+<published>2026-04-23T12:00:00+02:00</published>
+<updated>2026-04-23T12:00:00+02:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;adaptive finite elements on time-continuous space-time meshes&lt;/b&gt;&lt;br&gt;
+o. wege&lt;br&gt;
+&lt;i&gt;phd talks series at mox, politecnico di milano&lt;/i&gt;&lt;br&gt;
+milan, italy, 23 apr 2026&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/talks.html&quot;&gt;all talks&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new talk on posteriori error estimation for adaptive space-time finite elements</title>
+<link href="https://olwege.github.io/talks.html"/>
+<id>https://olwege.github.io/talks.html#2025-09-23</id>
+<published>2025-09-23T12:00:00+02:00</published>
+<updated>2025-09-23T12:00:00+02:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;posteriori error estimation for adaptive space-time finite elements&lt;/b&gt;&lt;br&gt;
+o. wege, n. hosters, m. behr&lt;br&gt;
+&lt;i&gt;11th gacm colloquium on computational mechanics for young scientists&lt;/i&gt;&lt;br&gt;
+braunschweig, germany, 23 sep 2025&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/talks.html&quot;&gt;all talks&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new talk on fluid-structure interaction in plastics extrusion dies using adaptive space-time finite elements</title>
+<link href="https://olwege.github.io/talks.html"/>
+<id>https://olwege.github.io/talks.html#2025-06-04</id>
+<published>2025-06-04T12:00:00+02:00</published>
+<updated>2025-06-04T12:00:00+02:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;fluid-structure interaction in plastics extrusion dies using adaptive space-time finite elements&lt;/b&gt;&lt;br&gt;
+o. wege, n. hosters, j. sasse, c. hopmann, m. behr&lt;br&gt;
+&lt;i&gt;2nd math 2 product (m2p 2025)&lt;/i&gt;&lt;br&gt;
+valencia, spain, 4 jun 2025&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/talks.html&quot;&gt;all talks&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new talk on erweiterung der multi-level hp finite cell methode für eine effiziente thermo-viskoplastische analyse</title>
+<link href="https://olwege.github.io/talks.html"/>
+<id>https://olwege.github.io/talks.html#2024-11-14</id>
+<published>2024-11-14T12:00:00+01:00</published>
+<updated>2024-11-14T12:00:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;erweiterung der multi-level hp finite cell methode für eine effiziente thermo-viskoplastische analyse&lt;/b&gt;&lt;br&gt;
+o. wege&lt;br&gt;
+&lt;i&gt;deutschlandpreis 2024 des fachbereichstags maschinenbau&lt;/i&gt;&lt;br&gt;
+kaiserslautern, germany, 14 nov 2024 (award talk, in german)&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/talks.html&quot;&gt;all talks&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new talk on an improved multi-level hp finite cell method for efficient thermo-viscoplastic analyses</title>
+<link href="https://olwege.github.io/talks.html"/>
+<id>https://olwege.github.io/talks.html#2024-07-26</id>
+<published>2024-07-26T12:00:00+02:00</published>
+<updated>2024-07-26T12:00:00+02:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;an improved multi-level hp finite cell method for efficient thermo-viscoplastic analyses&lt;/b&gt;&lt;br&gt;
+o. wege, j. n. schmäke, m. ruess&lt;br&gt;
+&lt;i&gt;16th world congress on computational mechanics and 4th pan american congress on computational mechanics (wccm-panacm 2024)&lt;/i&gt;&lt;br&gt;
+vancouver, canada, 26 jul 2024&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/talks.html&quot;&gt;all talks&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new master&#x27;s thesis on extension of the multi-level hp finite cell method for efficient thermo-viscoplastic analysis</title>
+<link href="https://nbn-resolving.org/urn:nbn:de:hbz:due62-opus-61451"/>
+<id>https://nbn-resolving.org/urn:nbn:de:hbz:due62-opus-61451</id>
+<published>2024-03-20T12:00:00+01:00</published>
+<updated>2024-03-20T12:00:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;extension of the multi-level hp finite cell method for efficient thermo-viscoplastic analysis&lt;/b&gt;&lt;br&gt;
+o. wege&lt;br&gt;
+&lt;i&gt;master&#x27;s thesis&lt;/i&gt;, university of applied sciences düsseldorf (2024)&lt;/p&gt;
+&lt;p&gt;To achieve accurate results, the Finite Cell Method relies on the careful integration of the cells that are cut by the geometric boundary. This generally entails a more computationally demanding integration process compared to conventional FEM, as a large number of quadrature points are usually required in the cut cells. For linear analysis, this is a fair trade-off for the bypassed mesh generation. However, for non-linear analysis, such as viscoplasticity, the cut cells must be integrated many times during the solution procedure and are evaluated at the quadrature points in each iteration to solve the local equations. In this work, the field of viscoplastic analysis shall be extended by using non-negative moment fitting quadrature in the finite cell method combined with multi-level hp refinements. Instead of conventional cell partitioning to integrate the cut cells, this novel quadrature rule is used to find an optimized, usually much smaller set of quadrature points beforehand, which pays off in efficiency during the non-linear analysis. This approach is extended with multi-level hp refinements to precisely capture non-smooth features in local events. By coupling the viscoplastic with thermal analysis, a wide range of complex problems from engineering praxis can be modeled.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://nbn-resolving.org/urn:nbn:de:hbz:due62-opus-61451&quot;&gt;urn:nbn:de:hbz:due62-opus-61451&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+<entry>
+<title>new bachelor&#x27;s thesis on topologieoptimierung von gitterstrukturen zum design solider leichtbaukomponenten</title>
+<link href="https://olwege.github.io/files/Wege2022_Thesis_TrussOptimization_ger.pdf"/>
+<id>https://olwege.github.io/files/Wege2022_Thesis_TrussOptimization_ger.pdf</id>
+<published>2022-02-01T12:00:00+01:00</published>
+<updated>2022-02-01T12:00:00+01:00</updated>
+<content type="html">&lt;p&gt;&lt;b&gt;topologieoptimierung von gitterstrukturen zum design solider leichtbaukomponenten&lt;/b&gt;&lt;br&gt;
+o. wege&lt;br&gt;
+&lt;i&gt;bachelor&#x27;s thesis&lt;/i&gt;, university of applied sciences düsseldorf (2022), in german&lt;/p&gt;
+&lt;p&gt;Motiviert durch die rasante Ausweitung der Konstruktionsfreiheit in der additiven Fertigung wird in dieser Thesis die Topologieoptimierung von Gitterstrukturen behandelt. Der kontinuierliche Entwurfsraum eines Bauteils wird dabei durch ein Stabtragwerk ersetzt, das auf Basis der Finite-Elemente-Methode analysiert wird. Für die Finite-Elemente-Analyse steht ein Framework zur Verfügung, in dem eine Topologieoptimierung des Stabtragwerks implementiert wurde. Dazu wurden die Methoden der Optimierung mechanischer Strukturen recherchiert und klassifiziert. Hierbei ließ sich ein Optimalitätskriterienverfahren als geeignete Lösungsstrategie zur Implementation identifizieren. Um den Algorithmus zu verifizieren und den Einfluss des Startentwurfs zu untersuchen werden diverse Modelle mit unterschiedlichen Konfigurationen vorgestellt, die eine Beurteilung der Eignung und Leistungsfähigkeit der Implementation zulassen. Grundgedanke der Arbeit ist, mit einfachen Methoden aus der statischen Mechanik und Optimierung ein Verfahren umzusetzen, das den Zweck der Topologieoptimierung erfüllt. Dazu wurden zusätzlich experimentelle Ansätze zur Effizienzsteigerung verfolgt und Methoden eingebunden, die besonders auf die Behandlung der statischen Bestimmtheit des Fachwerks abzielen, um diese im Optimierungsverlauf zu garantieren. Ein besonderes Augenmerk lag auf der Bildung eines Modells, das einen Startentwurf bietet, der sich für die Topologieoptimierung eignet und gleichzeitig flexibel definierbar ist.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/files/Wege2022_Poster_TrussOptimization_en.pdf&quot;&gt;poster&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/files/Wege2022_Thesis_TrussOptimization_ger.pdf&quot;&gt;pdf&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+
+</feed>

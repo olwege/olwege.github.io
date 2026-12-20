@@ -57,3 +57,9 @@ body.wide {
 .wide figure img {
   width: 100%;
 }
+
+/* the pixel feed button in the footer */
+footer img {
+  vertical-align: middle;
+  image-rendering: pixelated;
+}
