@@ -55,12 +55,22 @@ body.wide {
   max-width: none;
 }
 
+/* the black box spans the whole window, the photo and caption in it line up
+   with the text above */
 .wide figure {
-  margin: 0;
+  margin: 0 -1em;
+  padding: 0 1em;
+  background: black;
+  color: white;
 }
 
 .wide figure img {
+  display: block;
   width: auto;
+}
+
+.wide figcaption {
+  padding: 0.5em 0 1em;
 }
 
 /* the pixel feed button in the footer */
