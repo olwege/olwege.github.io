@@ -13,6 +13,12 @@ fetch("photos.html")
     const image = document.createElement("img");
     link.append(image);
 
+    // the photo gets the window height below the header, so it is always shown whole
+    function fit() {
+      const top = link.closest("figure").getBoundingClientRect().top + window.scrollY;
+      image.style.maxHeight = (window.innerHeight - top - 16) + "px";
+    }
+
     function show() {
       let i = photos.findIndex((photo) => name(photo) === location.hash.slice(1));
       if (i === -1) i = 0;
@@ -32,9 +38,11 @@ fetch("photos.html")
     }
 
     window.addEventListener("hashchange", show);
+    window.addEventListener("resize", fit);
     document.addEventListener("keydown", (event) => {
       if (event.key === "ArrowLeft") previous.click();
       if (event.key === "ArrowRight") next.click();
     });
     show();
+    fit();
   });

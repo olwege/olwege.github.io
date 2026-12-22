@@ -32,13 +32,18 @@ dd {
 
 /* photos page */
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(12em, 1fr));
-  gap: 1.5em 1em;
+  columns: 12em;
+  column-gap: 1em;
 }
 
+/* photos of any shape flow down the columns, newest at the top left.
+   the space below each photo is padding, so every column starts at the same height */
 .gallery figure {
+  display: inline-block;
+  width: 100%;
   margin: 0;
+  padding-bottom: 1.5em;
+  break-inside: avoid;
 }
 
 hr {
@@ -55,7 +60,7 @@ body.wide {
 }
 
 .wide figure img {
-  width: 100%;
+  width: auto;
 }
 
 /* the pixel feed button in the footer */

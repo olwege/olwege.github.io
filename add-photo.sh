@@ -81,6 +81,30 @@ insert_before() { # file pattern block
 }
 
 insert_before photos.html '^<figure>' "$figure"
+
+# sort the gallery by year, newest first. photos of the same year keep their
+# order, so the new one is the first of its year. the year comes from the name.
+awk '
+  function year(s) {
+    if (match(s, /-[0-9][0-9][0-9][0-9]-[0-9]+"/)) return substr(s, RSTART + 1, 4)
+    return 0
+  }
+  !started && /^<figure>/ { started = 1 }
+  !started { pre = pre $0 "\n"; next }
+  post != "" || (!inside && $0 != "" && !/^<figure>/) { post = post $0 "\n"; next }
+  /^<figure>/ { inside = 1; n++; block[n] = "" }
+  inside { block[n] = block[n] $0 "\n" }
+  /^<\/figure>/ { inside = 0; key[n] = year(block[n]) }
+  END {
+    for (i = 2; i <= n; i++) {        # insertion sort, keeps equal years in order
+      b = block[i]; k = key[i]
+      for (j = i - 1; j >= 1 && key[j] + 0 < k + 0; j--) { block[j + 1] = block[j]; key[j + 1] = key[j] }
+      block[j + 1] = b; key[j + 1] = k
+    }
+    printf "%s", pre
+    for (i = 1; i <= n; i++) printf "%s%s", block[i], (i < n ? "\n" : "")
+    printf "%s", post
+  }' photos.html > .new && mv .new photos.html
 insert_before feed.xml '^<entry>' "$entry"
 # the feed's own <updated> is the first one in the file
 awk -v now="$now" '!done && /^<updated>/ { print "<updated>" now "</updated>"; done = 1; next }

@@ -5,13 +5,109 @@
 <link href="https://olwege.github.io/"/>
 <link rel="self" type="application/atom+xml" href="https://olwege.github.io/feed.xml"/>
 <id>https://olwege.github.io/</id>
-<updated>2026-12-05T12:09:00+01:00</updated>
+<updated>2026-12-22T14:16:26+01:00</updated>
 <author><name>oliver wege</name></author>
 <icon>https://olwege.github.io/favicon.ico</icon>
 <!-- newest entry first. to add one, copy an entry of the same kind and edit it.
      dates look like 2026-12-19T12:00:00+01:00 (+02:00 in summer).
      set the feed's <updated> above to the newest entry's date.
      the content is html written with &lt; &gt; &amp; instead of < > & -->
+
+<entry>
+<title>new photo from düsseldorf</title>
+<link href="https://olwege.github.io/viewer.html#duesseldorf-2026-2"/>
+<id>https://olwege.github.io/viewer.html#duesseldorf-2026-2</id>
+<published>2026-12-22T14:16:26+01:00</published>
+<updated>2026-12-22T14:16:26+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#duesseldorf-2026-2&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/duesseldorf-2026-2.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;düsseldorf, germany, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;düsseldorf, germany, 2026&lt;br&gt;
+&lt;i&gt;my beloved bilk train station&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/duesseldorf-2026-2.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from porto venere</title>
+<link href="https://olwege.github.io/viewer.html#porto-venere-2023-1"/>
+<id>https://olwege.github.io/viewer.html#porto-venere-2023-1</id>
+<published>2026-12-22T13:55:13+01:00</published>
+<updated>2026-12-22T13:55:13+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#porto-venere-2023-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/porto-venere-2023-1.jpg&quot; width=&quot;900&quot; height=&quot;612&quot; alt=&quot;porto venere, italy, 2023&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;porto venere, italy, 2023&lt;br&gt;
+&lt;i&gt;the grand hotel showing of its summerly colors in the sun&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/porto-venere-2023-1.jpg" width="900" height="612"/>
+</entry>
+
+<entry>
+<title>new photo from amsterdam</title>
+<link href="https://olwege.github.io/viewer.html#amsterdam-2022-2"/>
+<id>https://olwege.github.io/viewer.html#amsterdam-2022-2</id>
+<published>2026-12-22T13:51:50+01:00</published>
+<updated>2026-12-22T13:51:50+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#amsterdam-2022-2&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/amsterdam-2022-2.jpg&quot; width=&quot;900&quot; height=&quot;612&quot; alt=&quot;amsterdam, netherlands, 2022&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;amsterdam, netherlands, 2022&lt;br&gt;
+&lt;i&gt;lovely wooden frames and stacked globes&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/amsterdam-2022-2.jpg" width="900" height="612"/>
+</entry>
+
+<entry>
+<title>new photo from amsterdam</title>
+<link href="https://olwege.github.io/viewer.html#amsterdam-2022-1"/>
+<id>https://olwege.github.io/viewer.html#amsterdam-2022-1</id>
+<published>2026-12-22T13:48:30+01:00</published>
+<updated>2026-12-22T13:48:30+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#amsterdam-2022-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/amsterdam-2022-1.jpg&quot; width=&quot;612&quot; height=&quot;900&quot; alt=&quot;amsterdam, netherlands, 2022&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;amsterdam, netherlands, 2022&lt;br&gt;
+&lt;i&gt;mannequin taking a nap in the wheel case at ndsm-werf&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/amsterdam-2022-1.jpg" width="612" height="900"/>
+</entry>
+
+<entry>
+<title>new photo from oberstdorf</title>
+<link href="https://olwege.github.io/viewer.html#oberstdorf-2022-1"/>
+<id>https://olwege.github.io/viewer.html#oberstdorf-2022-1</id>
+<published>2026-12-22T13:41:56+01:00</published>
+<updated>2026-12-22T13:41:56+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#oberstdorf-2022-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/oberstdorf-2022-1.jpg&quot; width=&quot;900&quot; height=&quot;600&quot; alt=&quot;oberstdorf, germany, 2022&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;oberstdorf, germany, 2022&lt;br&gt;
+&lt;i&gt;dreamy atmosphere on the kegelkopf&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/oberstdorf-2022-1.jpg" width="900" height="600"/>
+</entry>
+
+<entry>
+<title>new photo from new york city</title>
+<link href="https://olwege.github.io/viewer.html#new-york-city-2026-3"/>
+<id>https://olwege.github.io/viewer.html#new-york-city-2026-3</id>
+<published>2026-12-21T12:40:32+01:00</published>
+<updated>2026-12-21T12:40:32+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#new-york-city-2026-3&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/new-york-city-2026-3.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;new york city, united states, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;new york city, united states, 2026&lt;br&gt;
+&lt;i&gt;shooting hoops in the sun&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/new-york-city-2026-3.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from queens, ny</title>
+<link href="https://olwege.github.io/viewer.html#queens-ny-2026-1"/>
+<id>https://olwege.github.io/viewer.html#queens-ny-2026-1</id>
+<published>2026-12-21T12:37:52+01:00</published>
+<updated>2026-12-21T12:37:52+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#queens-ny-2026-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/queens-ny-2026-1.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;queens, ny, united states, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;queens, ny, united states, 2026&lt;br&gt;
+&lt;i&gt;in the airtrain from jfk to jamaica station&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/queens-ny-2026-1.jpg" width="900" height="603"/>
+</entry>
+
+<entry>
+<title>new photo from new brunswick</title>
+<link href="https://olwege.github.io/viewer.html#new-brunswick-2026-1"/>
+<id>https://olwege.github.io/viewer.html#new-brunswick-2026-1</id>
+<published>2026-12-21T12:29:50+01:00</published>
+<updated>2026-12-21T12:29:50+01:00</updated>
+<content type="html">&lt;p&gt;&lt;a href=&quot;https://olwege.github.io/viewer.html#new-brunswick-2026-1&quot;&gt;&lt;img src=&quot;https://olwege.github.io/photos/thumbs/new-brunswick-2026-1.jpg&quot; width=&quot;900&quot; height=&quot;603&quot; alt=&quot;new brunswick, united states, 2026&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;new brunswick, united states, 2026&lt;br&gt;
+&lt;i&gt;homes on hamilton street taking an evening sunbath&lt;/i&gt;&lt;/p&gt;</content>
+<media:thumbnail url="https://olwege.github.io/photos/thumbs/new-brunswick-2026-1.jpg" width="900" height="603"/>
+</entry>
 
 <entry>
 <title>new photo from new york city</title>
