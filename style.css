@@ -68,3 +68,41 @@ footer img {
   vertical-align: middle;
   image-rendering: pixelated;
 }
+
+/* home page on phones: title and links on top, intro and random photo side by
+   side, the email line below. header and main step aside so their parts can
+   go in one grid */
+@media (max-width: 40em) {
+  body:has(#random-photo) {
+    display: grid;
+    grid-template-columns: 1fr 45%;
+    column-gap: 1em;
+  }
+
+  body:has(#random-photo) :is(header, main) {
+    display: contents;
+  }
+
+  body:has(#random-photo) > *,
+  body:has(#random-photo) :is(header, main) > * {
+    grid-column: 1 / -1;
+  }
+
+  body:has(#random-photo) > hr {
+    margin-inline: 0;
+  }
+
+  body:has(#random-photo) main > p {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  body:has(#random-photo) #random-photo {
+    grid-column: 2;
+    grid-row: 3;
+    float: none;
+    width: auto;
+    max-width: none;
+    margin: 1em 0;
+  }
+}
