@@ -55,11 +55,11 @@ body.wide {
   max-width: none;
 }
 
-/* the black box spans the whole window, the photo and caption in it line up
-   with the text above */
+/* the photo in a black box just as wide as it, with previous, counter and next
+   above it and the caption below. the black space is the same everywhere */
 .wide figure {
-  margin: 0 -1em;
-  padding: 0 1em;
+  width: min-content;
+  margin: 1em 0;
   background: black;
   color: white;
 }
@@ -67,10 +67,22 @@ body.wide {
 .wide figure img {
   display: block;
   width: auto;
+  max-width: calc(100vw - 2em);
 }
 
+#photo-nav {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+}
+
+#photo-nav,
 .wide figcaption {
-  padding: 0.5em 0 1em;
+  padding: 0.5em;
+}
+
+.wide figure a {
+  color: white;
 }
 
 /* the pixel feed button in the footer */

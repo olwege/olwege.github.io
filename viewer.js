@@ -1,5 +1,6 @@
 // photo viewer: shows the photo named in the address (viewer.html#berlin-2026-1)
-// at full width with its caption. the photos and their order come from photos.html.
+// with its caption. a click on the photo opens it in full size. the photos and
+// their order come from photos.html.
 fetch("photos.html")
   .then((response) => response.text())
   .then((html) => {
@@ -13,9 +14,15 @@ fetch("photos.html")
     const image = document.createElement("img");
     link.append(image);
 
-    // the photo gets the window height below the header, so it is always shown whole
+    // on larger screens the photo gets the window height below its top, so it is
+    // always shown whole. phones just show it at full width.
+    const phone = window.matchMedia("(max-width: 40em)");
     function fit() {
-      const top = link.closest("figure").getBoundingClientRect().top + window.scrollY;
+      if (phone.matches) {
+        image.style.maxHeight = "";
+        return;
+      }
+      const top = link.getBoundingClientRect().top + window.scrollY;
       image.style.maxHeight = (window.innerHeight - top - 16) + "px";
     }
 
@@ -27,7 +34,7 @@ fetch("photos.html")
 
       image.src = "photos/" + name(photo) + ".jpg";
       image.alt = photo.querySelector("img").alt;
-      link.href = "#" + nextName;
+      link.href = image.src;
       document.getElementById("caption").replaceChildren(
         ...photo.querySelector("figcaption").cloneNode(true).childNodes);
       document.getElementById("photo-name").textContent = name(photo);

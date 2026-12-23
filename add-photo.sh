@@ -56,7 +56,7 @@ figure="<figure>
 "
 
 # inside the feed the html is escaped once more
-html="<p><a href=\"$site/viewer.html#$name\"><img src=\"$site/photos/thumbs/$name.jpg\" width=\"$w\" height=\"$h\" alt=\"$place\"></a></p>
+html="<p><a href=\"$site/photos/$name.jpg\"><img src=\"$site/photos/thumbs/$name.jpg\" width=\"$w\" height=\"$h\" alt=\"$place\"></a></p>
 <p>$place<br>
 <i>$note</i></p>"
 html="$(printf '%s' "$html" | sed 's/&/\&amp;/g; s/</\&lt;/g; s/>/\&gt;/g; s/"/\&quot;/g')"
